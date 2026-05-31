@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  
+  <meta
+    name="description"
+    content="NovaBiz responsive business services website with an admin management section."
+  />
+  <title>NovaBiz | Business Services</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- =========================
+       PUBLIC WEBSITE
+  ========================== -->
+  <div class="topbar">
+    <div class="container topbar-content">
+      <span>📞 +977 9800000000</span>
+      <span>✉️ hello@novabiz.com</span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container nav">
+      <a class="logo" href="#home" aria-label="NovaBiz home">
+        <span class="logo-mark">N</span>
+        <span>NovaBiz</span>
+      </a>
+
+      <button
+        class="menu-btn"
+        id="menuBtn"
+        type="button"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+      >
+        ☰
+      </button>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#contact">Contact</a>
+        <button class="btn btn-primary" id="openAdminBtn" type="button">
+          Admin Panel
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="publicWebsite">
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">🚀 Smart Business Solutions</span>
+          <h1>Grow your business with modern digital services.</h1>
+          <p>
+            NovaBiz helps small and growing businesses with websites, branding,
+            digital marketing, and custom management systems.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#services">Explore Services</a>
+            <a class="btn btn-light" href="#contact">Request Consultation</a>
+          </div>
+        </div>
+
+        <div class="hero-card">
+          <h3>Business Growth Dashboard</h3>
+          <p>Simple, clear, and focused on results.</p>
+
+          <div class="hero-card-grid">
+            <div class="metric">
+              <strong>120+</strong>
+              <span>Projects Completed</span>
+            </div>
+
+            <div class="metric">
+              <strong>98%</strong>
+              <span>Client Satisfaction</span>
+            </div>
+
+            <div class="metric">
+              <strong>24/7</strong>
+              <span>Support Available</span>
+            </div>
+
+            <div class="metric">
+              <strong>5+</strong>
+              <span>Years Experience</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="services">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Our Services</span>
+            <h2>Solutions designed for growth</h2>
+          </div>
+
+          <p>
+            Each card includes the required title, image, category, and short
+            description. The cards are managed from the admin dashboard.
+          </p>
+        </div>
+
+        <div class="public-toolbar">
+          <input
+            id="publicSearchInput"
+            type="search"
+            placeholder="Search services by title..."
+            aria-label="Search public services by title"
+          />
+
+          <select
+            id="publicCategoryFilter"
+            aria-label="Filter public services by category"
+          >
+            <option value="all">All Categories</option>
+          </select>
+        </div>
+
+        <div class="cards" id="serviceCards"></div>
+        <p class="empty-state hidden" id="publicEmptyState">
+          No matching services found.
+        </p>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container about-grid">
+        <div>
+          <span class="eyebrow">About NovaBiz</span>
+          <h2>Practical digital support for modern businesses.</h2>
+
+          <p class="muted-text">
+            We combine design, technology, and business understanding to help
+            organizations build a stronger online presence and improve daily
+            work.
+          </p>
+        </div>
+
+        <div class="about-box">
+          <h3>Why choose us?</h3>
+
+          <div class="checks">
+            <div class="check">
+              <span>✓</span>
+              <div>
+                <strong>Responsive design</strong><br />
+                <small>Works smoothly on desktop, tablet, and mobile.</small>
+              </div>
+            </div>
+
+            <div class="check">
+              <span>✓</span>
+              <div>
+                <strong>Easy management</strong><br />
+                <small>Add, edit, search, filter, and delete services.</small>
+              </div>
+            </div>
+
+            <div class="check">
+              <span>✓</span>
+              <div>
+                <strong>LocalStorage</strong><br />
+                <small>Changes remain saved after refreshing the browser.</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="portfolio">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Portfolio</span>
+            <h2>Selected work</h2>
+          </div>
+
+          <p>Example projects completed for growing businesses.</p>
+        </div>
+
+        <div class="portfolio-grid">
+          <article class="project project-ecommerce">
+            <img
+              src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=900&q=80"
+              alt="Ecommerce platform project"
+            />
+            <div class="project-overlay"></div>
+            <div class="project-content">
+              <span class="project-category">Ecommerce</span>
+              <h3>Ecommerce Platform</h3>
+              <p>Online store with product management and payment workflow.</p>
+            </div>
+          </article>
+
+          <article class="project project-corporate">
+            <img
+              src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=900&q=80"
+              alt="Corporate website project"
+            />
+            <div class="project-overlay"></div>
+            <div class="project-content">
+              <span class="project-category">Business Website</span>
+              <h3>Corporate Website</h3>
+              <p>Professional business presentation with inquiry forms.</p>
+            </div>
+          </article>
+
+          <article class="project project-booking">
+            <img
+              src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=900&q=80"
+              alt="Booking dashboard project"
+            />
+            <div class="project-overlay"></div>
+            <div class="project-content">
+              <span class="project-category">Management System</span>
+              <h3>Booking Dashboard</h3>
+              <p>Service scheduling and customer management system.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container contact-grid">
+        <div>
+          <span class="eyebrow">Contact Us</span>
+          <h2>Let’s discuss your next project.</h2>
+
+          <p class="muted-text">
+            Send your details and our team will respond soon.
+          </p>
+
+          <div class="contact-details">
+            <div>📍 Kathmandu, Nepal</div>
+            <div>📞 +977 9800000000</div>
+            <div>✉️ hello@novabiz.com</div>
+          </div>
+        </div>
+
+        <form class="contact-box form-grid" id="contactForm" novalidate>
+          <div>
+            <label for="contactName">Full Name</label>
+            <input
+              id="contactName"
+              type="text"
+              placeholder="Enter your name"
+            />
+            <small class="error" id="contactNameError"></small>
+          </div>
+
+          <div>
+            <label for="contactEmail">Email Address</label>
+            <input
+              id="contactEmail"
+              type="email"
+              placeholder="Enter your email"
+            />
+            <small class="error" id="contactEmailError"></small>
+          </div>
+
+          <div>
+            <label for="contactMessage">Message</label>
+            <textarea
+              id="contactMessage"
+              placeholder="Tell us about your project"
+            ></textarea>
+            <small class="error" id="contactMessageError"></small>
+          </div>
+
+          <button class="btn btn-primary" type="submit">
+            Send Message
+          </button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer id="publicFooter">
+    <div class="container footer-content">
+      <strong>NovaBiz</strong>
+      <span>© <span id="year"></span> NovaBiz. All rights reserved.</span>
+    </div>
+  </footer>
+
+  <!-- =========================
+       LOGIN SCREEN
+  ========================== -->
+  <section class="login-overlay hidden" id="loginOverlay">
+    <div class="login-card">
+      <button
+        class="close-btn"
+        id="closeLoginBtn"
+        type="button"
+        aria-label="Close login"
+      >
+        ×
+      </button>
+
+      <span class="eyebrow">Admin Login</span>
+      <h2>Login to manage services</h2>
+      <p class="muted-text">
+        Use the dummy username and password provided in the README file.
+      </p>
+
+      <form class="form-grid login-form" id="loginForm">
+        <div>
+          <label for="loginUsername">Username</label>
+          <input
+            id="loginUsername"
+            type="text"
+            placeholder="Enter username"
+            autocomplete="username"
+          />
+        </div>
+
+        <div>
+          <label for="loginPassword">Password</label>
+          <input
+            id="loginPassword"
+            type="password"
+            placeholder="Enter password"
+            autocomplete="current-password"
+          />
+        </div>
+
+        <small class="error" id="loginError"></small>
+
+        <button class="btn btn-primary" type="submit">
+          Login
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <!-- =========================
+       ADMIN DASHBOARD
+  ========================== -->
+  <section class="admin-dashboard hidden" id="adminDashboard">
+    <aside class="admin-sidebar">
+      <a class="logo admin-logo" href="#adminTop">
+        <span class="logo-mark">N</span>
+        <span>NovaBiz Admin</span>
+      </a>
+
+      <nav class="admin-nav">
+        <a href="#adminTop">Overview</a>
+        <a href="#manageServices">Manage Services</a>
+        <button id="viewWebsiteBtn" type="button">View Website</button>
+        <button id="logoutBtn" type="button">Logout</button>
+      </nav>
+    </aside>
+
+    <div class="admin-main">
+      <header class="admin-header" id="adminTop">
+        <div>
+          <span class="eyebrow">Admin / Management</span>
+          <h1>Dashboard</h1>
+          <p class="muted-text">
+            Add, edit, delete, search, and filter service items.
+          </p>
+        </div>
+
+        <button class="btn btn-light" id="viewWebsiteTopBtn" type="button">
+          Back to Website
+        </button>
+      </header>
+
+      <div class="stats-grid">
+        <article class="stat-box">
+          <span>Total Services</span>
+          <strong id="totalServices">0</strong>
+        </article>
+
+        <article class="stat-box">
+          <span>Total Categories</span>
+          <strong id="totalCategories">0</strong>
+        </article>
+
+        <article class="stat-box">
+          <span>Data Storage</span>
+          <strong>LocalStorage</strong>
+        </article>
+      </div>
+
+      <section class="admin-panel" id="manageServices">
+        <div class="panel-head">
+          <div>
+            <span class="eyebrow">Service Form</span>
+            <h2 id="formTitle">Add New Service</h2>
+          </div>
+
+          <button
+            class="btn btn-light hidden"
+            id="cancelEditBtn"
+            type="button"
+          >
+            Cancel Edit
+          </button>
+        </div>
+
+        <form class="service-form" id="serviceForm" novalidate>
+          <input type="hidden" id="serviceId" />
+
+          <div>
+            <label for="serviceTitle">Title</label>
+            <input
+              id="serviceTitle"
+              type="text"
+              placeholder="Example: Website Development"
+            />
+            <small class="error" id="serviceTitleError"></small>
+          </div>
+
+          <div>
+            <label for="serviceCategory">Category</label>
+            <input
+              id="serviceCategory"
+              type="text"
+              placeholder="Example: Web Service"
+            />
+            <small class="error" id="serviceCategoryError"></small>
+          </div>
+
+          <div class="full-width">
+            <label for="serviceImage">Image URL</label>
+            <input
+              id="serviceImage"
+              type="text"
+              placeholder="https://example.com/service-image.jpg"
+            />
+            <small class="error" id="serviceImageError"></small>
+          </div>
+
+          <div class="full-width">
+            <label for="serviceDescription">Description</label>
+            <textarea
+              id="serviceDescription"
+              placeholder="Write a short service description"
+            ></textarea>
+            <small class="error" id="serviceDescriptionError"></small>
+          </div>
+
+          <button class="btn btn-primary" id="saveBtn" type="submit">
+            Add Service
+          </button>
+        </form>
+      </section>
+
+      <section class="admin-panel">
+        <div class="panel-head">
+          <div>
+            <span class="eyebrow">Service List</span>
+            <h2>Current Services</h2>
+          </div>
+
+          <button class="btn btn-danger" id="resetBtn" type="button">
+            Reset Demo Data
+          </button>
+        </div>
+
+        <div class="admin-toolbar">
+          <input
+            id="adminSearchInput"
+            type="search"
+            placeholder="Search services by title..."
+          />
+
+          <select id="adminCategoryFilter">
+            <option value="all">All Categories</option>
+          </select>
+        </div>
+
+        <div class="table-wrap">
+          <table class="service-table">
+            <thead>
+              <tr>
+                <th>Image</th>
+                <th>Title</th>
+                <th>Category</th>
+                <th>Description</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+
+            <tbody id="adminServiceTable"></tbody>
+          </table>
+        </div>
+
+        <p class="empty-state hidden" id="adminEmptyState">
+          No matching services found.
+        </p>
+      </section>
+    </div>
+  </section>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
